@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "subject": "Board Meeting Intimation",
+      "desc": "Board meeting scheduled to approve quarterly results.",
+      "an_dt": "18-Apr-2026 11:15:00"
+    },
+    {
+      "subject": "Outcome of Board Meeting",
+      "desc": "Quarterly numbers approved by the board.",
+      "an_dt": "18-Apr-2026 14:45:00"
+    }
+  ]
+}

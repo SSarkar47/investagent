@@ -1,0 +1,59 @@
+sources:
+  reuters:
+    enabled: true
+    source_type: news
+    method: rss
+    domain_concurrency: 5
+    crawl_delay_seconds: 1
+    rss_feeds:
+      - https://feeds.reuters.com/reuters/businessNews
+      - https://feeds.reuters.com/reuters/technologyNews
+
+  moneycontrol:
+    enabled: true
+    source_type: news
+    method: rss
+    domain_concurrency: 3
+    crawl_delay_seconds: 2
+    rss_feeds:
+      - https://www.moneycontrol.com/rss/latestnews.xml
+      - https://www.moneycontrol.com/rss/marketreports.xml
+      - https://www.moneycontrol.com/rss/economy.xml
+
+  et_markets:
+    enabled: true
+    source_type: news
+    method: rss
+    domain_concurrency: 3
+    crawl_delay_seconds: 2
+    rss_feeds:
+      - https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+      - https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms
+      - https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
+
+  sec_edgar:
+    enabled: true
+    source_type: filing
+    method: api
+    domain_concurrency: 5
+    crawl_delay_seconds: 0.1   # SEC allows 10 req/s
+    lookback_days: 30
+    queries:
+      - artificial intelligence
+      - climate risk
+      - supply chain
+      - semiconductor
+      - India operations
+
+  reddit:
+    enabled: true
+    source_type: social
+    method: api
+    domain_concurrency: 2
+    crawl_delay_seconds: 1
+    subreddits:
+      - IndiaInvestments
+      - stocks
+      - investing
+      - IndianStockMarket
+    post_limit: 25

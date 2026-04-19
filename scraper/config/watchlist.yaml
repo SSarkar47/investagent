@@ -1,0 +1,395 @@
+# Nifty 50 + selected Indian equity watchlist
+# Fields: symbol (NSE), bse_code, company_name, sector, industry, aliases
+# aliases: short names, colloquial names, brand names the press actually uses
+
+tickers:
+
+  # ── IT / Technology ──────────────────────────────────────────────────────
+  - symbol: TCS
+    bse_code: "532540"
+    company_name: "Tata Consultancy Services"
+    sector: it
+    industry: "IT Services"
+    aliases: ["TCS", "Tata Consultancy", "Tata Consulting"]
+
+  - symbol: INFY
+    bse_code: "500209"
+    company_name: "Infosys"
+    sector: it
+    industry: "IT Services"
+    aliases: ["Infosys", "INFY", "Infosys Limited"]
+
+  - symbol: WIPRO
+    bse_code: "507685"
+    company_name: "Wipro"
+    sector: it
+    industry: "IT Services"
+    aliases: ["Wipro", "Wipro Limited"]
+
+  - symbol: HCLTECH
+    bse_code: "532281"
+    company_name: "HCL Technologies"
+    sector: it
+    industry: "IT Services"
+    aliases: ["HCL Tech", "HCL Technologies", "HCL"]
+
+  - symbol: TECHM
+    bse_code: "532755"
+    company_name: "Tech Mahindra"
+    sector: it
+    industry: "IT Services"
+    aliases: ["Tech Mahindra", "TechM", "Tech M"]
+
+  # ── Banking ──────────────────────────────────────────────────────────────
+  - symbol: HDFCBANK
+    bse_code: "500180"
+    company_name: "HDFC Bank"
+    sector: banking
+    industry: "Private Sector Banking"
+    aliases: ["HDFC Bank", "HDFC", "HDFCBank"]
+
+  - symbol: ICICIBANK
+    bse_code: "532174"
+    company_name: "ICICI Bank"
+    sector: banking
+    industry: "Private Sector Banking"
+    aliases: ["ICICI Bank", "ICICI", "ICICIBank"]
+
+  - symbol: SBIN
+    bse_code: "500112"
+    company_name: "State Bank of India"
+    sector: banking
+    industry: "Public Sector Banking"
+    aliases: ["SBI", "State Bank", "State Bank of India"]
+
+  - symbol: KOTAKBANK
+    bse_code: "500247"
+    company_name: "Kotak Mahindra Bank"
+    sector: banking
+    industry: "Private Sector Banking"
+    aliases: ["Kotak Bank", "Kotak Mahindra", "Kotak", "KotakBank"]
+
+  - symbol: AXISBANK
+    bse_code: "532215"
+    company_name: "Axis Bank"
+    sector: banking
+    industry: "Private Sector Banking"
+    aliases: ["Axis Bank", "AxisBank", "Axis"]
+
+  - symbol: INDUSINDBK
+    bse_code: "532187"
+    company_name: "IndusInd Bank"
+    sector: banking
+    industry: "Private Sector Banking"
+    aliases: ["IndusInd Bank", "IndusInd", "Indusind"]
+
+  - symbol: BANKBARODA
+    bse_code: "532134"
+    company_name: "Bank of Baroda"
+    sector: banking
+    industry: "Public Sector Banking"
+    aliases: ["Bank of Baroda", "BOB", "BankBaroda"]
+
+  # ── Finance / NBFC / Insurance ───────────────────────────────────────────
+  - symbol: BAJFINANCE
+    bse_code: "500034"
+    company_name: "Bajaj Finance"
+    sector: finance
+    industry: "NBFC"
+    aliases: ["Bajaj Finance", "BajFinance", "Bajaj Fin"]
+
+  - symbol: BAJAJFINSV
+    bse_code: "532978"
+    company_name: "Bajaj Finserv"
+    sector: finance
+    industry: "Financial Services"
+    aliases: ["Bajaj Finserv", "BajFinsv", "Bajaj Financial Services"]
+
+  - symbol: HDFCLIFE
+    bse_code: "540777"
+    company_name: "HDFC Life Insurance"
+    sector: insurance
+    industry: "Life Insurance"
+    aliases: ["HDFC Life", "HDFCLife", "HDFC Life Insurance"]
+
+  - symbol: SBILIFE
+    bse_code: "540719"
+    company_name: "SBI Life Insurance"
+    sector: insurance
+    industry: "Life Insurance"
+    aliases: ["SBI Life", "SBILife", "SBI Life Insurance"]
+
+  # ── FMCG / Consumer ──────────────────────────────────────────────────────
+  - symbol: HINDUNILVR
+    bse_code: "500696"
+    company_name: "Hindustan Unilever"
+    sector: fmcg
+    industry: "FMCG"
+    aliases: ["HUL", "Hindustan Unilever", "Unilever India", "HinduUnilvr"]
+
+  - symbol: ITC
+    bse_code: "500875"
+    company_name: "ITC"
+    sector: fmcg
+    industry: "Diversified FMCG"
+    aliases: ["ITC", "ITC Limited", "ITC Ltd"]
+
+  - symbol: NESTLEIND
+    bse_code: "500790"
+    company_name: "Nestle India"
+    sector: fmcg
+    industry: "FMCG"
+    aliases: ["Nestle", "Nestle India", "Maggi"]
+
+  - symbol: BRITANNIA
+    bse_code: "500825"
+    company_name: "Britannia Industries"
+    sector: fmcg
+    industry: "FMCG"
+    aliases: ["Britannia", "Britannia Industries", "Britannia Biscuits"]
+
+  - symbol: TATACONSUM
+    bse_code: "500800"
+    company_name: "Tata Consumer Products"
+    sector: fmcg
+    industry: "FMCG"
+    aliases: ["Tata Consumer", "TataConsum", "Tata Tea", "Tetley"]
+
+  # ── Energy / Oil & Gas ───────────────────────────────────────────────────
+  - symbol: RELIANCE
+    bse_code: "500325"
+    company_name: "Reliance Industries"
+    sector: energy
+    industry: "Oil & Gas / Retail / Telecom"
+    aliases: ["RIL", "Reliance", "Reliance Industries", "Jio", "Reliance Jio"]
+
+  - symbol: ONGC
+    bse_code: "500312"
+    company_name: "Oil and Natural Gas Corporation"
+    sector: energy
+    industry: "Oil & Gas Exploration"
+    aliases: ["ONGC", "Oil and Natural Gas", "Oil India"]
+
+  - symbol: BPCL
+    bse_code: "500547"
+    company_name: "Bharat Petroleum Corporation"
+    sector: energy
+    industry: "Oil Refining & Marketing"
+    aliases: ["BPCL", "Bharat Petroleum", "Bharat Petro"]
+
+  - symbol: NTPC
+    bse_code: "532555"
+    company_name: "NTPC"
+    sector: energy
+    industry: "Power Generation"
+    aliases: ["NTPC", "National Thermal Power", "NTPC Limited"]
+
+  - symbol: POWERGRID
+    bse_code: "532898"
+    company_name: "Power Grid Corporation of India"
+    sector: energy
+    industry: "Power Transmission"
+    aliases: ["Power Grid", "PowerGrid", "PGCIL"]
+
+  - symbol: COALINDIA
+    bse_code: "533278"
+    company_name: "Coal India"
+    sector: energy
+    industry: "Mining / Coal"
+    aliases: ["Coal India", "CoalIndia", "CIL"]
+
+  # ── Auto / Mobility ──────────────────────────────────────────────────────
+  - symbol: MARUTI
+    bse_code: "532500"
+    company_name: "Maruti Suzuki India"
+    sector: auto
+    industry: "Passenger Vehicles"
+    aliases: ["Maruti", "Maruti Suzuki", "Suzuki India", "MSIL"]
+
+  - symbol: TATAMOTORS
+    bse_code: "500570"
+    company_name: "Tata Motors"
+    sector: auto
+    industry: "Commercial & Passenger Vehicles"
+    aliases: ["Tata Motors", "TataMotors", "Jaguar Land Rover", "JLR"]
+
+  - symbol: MAHINDRA
+    bse_code: "500520"
+    company_name: "Mahindra and Mahindra"
+    sector: auto
+    industry: "Passenger & Commercial Vehicles"
+    aliases: ["M&M", "Mahindra", "Mahindra and Mahindra", "Mahindra Group"]
+
+  - symbol: HEROMOTOCO
+    bse_code: "500182"
+    company_name: "Hero MotoCorp"
+    sector: auto
+    industry: "Two-Wheelers"
+    aliases: ["Hero MotoCorp", "Hero Moto", "Hero Honda", "HeroMoto"]
+
+  - symbol: BAJAJ-AUTO
+    bse_code: "532977"
+    company_name: "Bajaj Auto"
+    sector: auto
+    industry: "Two & Three-Wheelers"
+    aliases: ["Bajaj Auto", "BajajAuto", "Bajaj Pulsar", "Bajaj Chetak"]
+
+  - symbol: EICHERMOT
+    bse_code: "505200"
+    company_name: "Eicher Motors"
+    sector: auto
+    industry: "Two-Wheelers / Trucks"
+    aliases: ["Eicher Motors", "Royal Enfield", "RE", "Eicher"]
+
+  # ── Pharma / Healthcare ──────────────────────────────────────────────────
+  - symbol: SUNPHARMA
+    bse_code: "524715"
+    company_name: "Sun Pharmaceutical Industries"
+    sector: pharma
+    industry: "Pharmaceuticals"
+    aliases: ["Sun Pharma", "SunPharma", "Sun Pharmaceutical"]
+
+  - symbol: DRREDDY
+    bse_code: "500124"
+    company_name: "Dr Reddy's Laboratories"
+    sector: pharma
+    industry: "Pharmaceuticals"
+    aliases: ["Dr Reddy", "Dr. Reddy's", "DRL", "DrReddy"]
+
+  - symbol: CIPLA
+    bse_code: "500087"
+    company_name: "Cipla"
+    sector: pharma
+    industry: "Pharmaceuticals"
+    aliases: ["Cipla", "Cipla Limited"]
+
+  - symbol: DIVISLAB
+    bse_code: "532488"
+    company_name: "Divi's Laboratories"
+    sector: pharma
+    industry: "API / Pharmaceuticals"
+    aliases: ["Divi's", "Divis", "Divi's Labs", "DivisLab"]
+
+  - symbol: APOLLOHOSP
+    bse_code: "508869"
+    company_name: "Apollo Hospitals"
+    sector: healthcare
+    industry: "Healthcare Services"
+    aliases: ["Apollo Hospitals", "Apollo Hospital", "ApolloHosp"]
+
+  # ── Metal / Materials ────────────────────────────────────────────────────
+  - symbol: TATASTEEL
+    bse_code: "500470"
+    company_name: "Tata Steel"
+    sector: metal
+    industry: "Steel"
+    aliases: ["Tata Steel", "TataSteel", "Tata Steel Europe"]
+
+  - symbol: JSWSTEEL
+    bse_code: "500228"
+    company_name: "JSW Steel"
+    sector: metal
+    industry: "Steel"
+    aliases: ["JSW Steel", "JSWSteel", "JSW", "Jindal South West"]
+
+  - symbol: HINDALCO
+    bse_code: "500440"
+    company_name: "Hindalco Industries"
+    sector: metal
+    industry: "Aluminium / Copper"
+    aliases: ["Hindalco", "Hindalco Industries", "Novelis"]
+
+  - symbol: VEDL
+    bse_code: "500295"
+    company_name: "Vedanta"
+    sector: metal
+    industry: "Diversified Metals & Mining"
+    aliases: ["Vedanta", "VEDL", "Vedanta Limited", "Hindustan Zinc"]
+
+  # ── Infrastructure / Construction ────────────────────────────────────────
+  - symbol: LT
+    bse_code: "500510"
+    company_name: "Larsen and Toubro"
+    sector: infra
+    industry: "Engineering & Construction"
+    aliases: ["L&T", "Larsen & Toubro", "Larsen and Toubro", "L and T"]
+
+  - symbol: ULTRACEMCO
+    bse_code: "532538"
+    company_name: "UltraTech Cement"
+    sector: infra
+    industry: "Cement"
+    aliases: ["UltraTech", "UltraTech Cement", "UltraCemco"]
+
+  - symbol: SHREECEM
+    bse_code: "500387"
+    company_name: "Shree Cement"
+    sector: infra
+    industry: "Cement"
+    aliases: ["Shree Cement", "ShreeCem", "Shree Cements"]
+
+  - symbol: GRASIM
+    bse_code: "500300"
+    company_name: "Grasim Industries"
+    sector: infra
+    industry: "Cement / VSF / Paints"
+    aliases: ["Grasim", "Grasim Industries", "Birla Cement", "UltraTech parent"]
+
+  - symbol: ADANIPORTS
+    bse_code: "532921"
+    company_name: "Adani Ports and Special Economic Zone"
+    sector: infra
+    industry: "Ports & Logistics"
+    aliases: ["Adani Ports", "APSEZ", "AdaniPorts"]
+
+  # ── Conglomerate ─────────────────────────────────────────────────────────
+  - symbol: ADANIENT
+    bse_code: "512599"
+    company_name: "Adani Enterprises"
+    sector: conglomerate
+    industry: "Diversified"
+    aliases: ["Adani Enterprises", "Adani Group", "AdaniEnt", "Adani"]
+
+  - symbol: ASIANPAINT
+    bse_code: "500820"
+    company_name: "Asian Paints"
+    sector: consumer
+    industry: "Paints & Coatings"
+    aliases: ["Asian Paints", "AsianPaint", "Asian Paint"]
+
+  - symbol: TITAN
+    bse_code: "500114"
+    company_name: "Titan Company"
+    sector: consumer
+    industry: "Watches / Jewellery"
+    aliases: ["Titan", "Titan Company", "Tanishq", "Titan Watches"]
+
+  # ── Telecom ──────────────────────────────────────────────────────────────
+  - symbol: BHARTIARTL
+    bse_code: "532454"
+    company_name: "Bharti Airtel"
+    sector: telecom
+    industry: "Telecommunications"
+    aliases: ["Airtel", "Bharti Airtel", "BhartiArtl", "Bharti"]
+
+  # ── Existing portfolio tickers ───────────────────────────────────────────
+  - symbol: CDSL
+    bse_code: "543232"
+    company_name: "Central Depository Services India"
+    sector: finance
+    industry: "Financial Infrastructure"
+    aliases: ["CDSL", "Central Depository", "Central Depository Services"]
+
+  - symbol: IRCTC
+    bse_code: "542830"
+    company_name: "Indian Railway Catering and Tourism Corporation"
+    sector: infra
+    industry: "Travel & Tourism"
+    aliases: ["IRCTC", "Indian Railway Catering", "Indian Railways Tourism"]
+
+  - symbol: ANGELONE
+    bse_code: "543235"
+    company_name: "Angel One"
+    sector: finance
+    industry: "Broking"
+    aliases: ["Angel One", "Angel Broking", "AngelOne"]

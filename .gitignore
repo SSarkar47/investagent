@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Secrets & credentials
+*.env
+.env.*
+secrets.yaml
+credentials.json
+*.pem
+*.key
+
+# Scraper output (data, not code)
+scraper/output/
+output/
+
+# Raw HTML cache
+scraper/output/raw_html/
+raw_html/
+
+# Fundamentals cache (regenerated on run)
+scraper/output/fundamentals_cache.json
+fundamentals_cache.json
+
+# Quality reports
+quality_reports*/
+scraper/output/quality_reports/
+
+# Pytest temp files
+pytest-cache-files-*/
+.pytest_cache/
+*/.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Duplicate/old folder
+investagentt/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
